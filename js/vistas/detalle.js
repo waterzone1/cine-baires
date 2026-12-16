@@ -21,11 +21,12 @@ const formulario = (pelicula, r) => html`
       </fieldset>
       <label class="campo">Tu opinión<textarea name="texto" rows="4" maxlength="600" placeholder="¿La recomendarías? ¿Por qué?">${r?.texto || ''}</textarea></label>
       <label class="campo">Tu nombre (opcional)<input name="nombre" maxlength="40" autocomplete="given-name" value="${r?.nombre || ''}"></label>
+      <p class="nota">Queda guardada solo en este dispositivo.</p>
       <p class="error-campo" role="alert"></p>
     </div>
     <div class="hoja-pie">
       <button type="button" class="boton" data-cerrar>Volver</button>
-      <button type="submit" class="boton boton-principal">${r ? 'Guardar cambios' : 'Publicar reseña'}</button>
+      <button type="submit" class="boton boton-principal">${r ? 'Guardar cambios' : 'Guardar reseña'}</button>
     </div>
   </form>`;
 
@@ -125,7 +126,7 @@ export function vistaDetalle(raiz, ctx, p) {
       try {
         almacen.guardarResena({ ...Object.fromEntries(new FormData(form)), id, peliculaId: p.id });
         d.close();
-        avisar(id ? 'Guardamos los cambios' : 'Publicamos tu reseña');
+        avisar(id ? 'Guardamos los cambios' : 'Guardamos tu reseña');
       } catch (error) {
         d.querySelector('.error-campo').textContent = error.message;
       }
