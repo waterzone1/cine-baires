@@ -1,0 +1,932 @@
+{
+ "page": 1,
+ "total_pages": 1,
+ "total_results": 16,
+ "results": [
+  {
+   "id": 18079,
+   "title": "Nueve reinas",
+   "original_title": "Nueve reinas",
+   "overview": "Dos estafadores se conocen de madrugada en Buenos Aires y se les cruza el negocio de su vida: vender una plancha falsa de estampillas rarísimas. Tienen un día para hacerlo y ningún motivo para confiar en el otro.",
+   "release_date": "2000-08-31",
+   "runtime": 114,
+   "genres": [
+    {
+     "id": 80,
+     "name": "Crimen"
+    },
+    {
+     "id": 53,
+     "name": "Suspenso"
+    },
+    {
+     "id": 18,
+     "name": "Drama"
+    }
+   ],
+   "genre_ids": [
+    80,
+    53,
+    18
+   ],
+   "poster_path": "assets/posters/nueve-reinas.svg",
+   "original_language": "es",
+   "production_countries": [
+    {
+     "iso_3166_1": "AR",
+     "name": "Argentina"
+    }
+   ],
+   "credits": {
+    "cast": [
+     {
+      "name": "Ricardo Darín"
+     },
+     {
+      "name": "Gastón Pauls"
+     },
+     {
+      "name": "Leticia Brédice"
+     }
+    ],
+    "crew": [
+     {
+      "job": "Director",
+      "name": "Fabián Bielinsky"
+     }
+    ]
+   },
+   "vote_average": 0,
+   "vote_count": 0,
+   "estado_cine": "cartelera"
+  },
+  {
+   "id": 25376,
+   "title": "El secreto de sus ojos",
+   "original_title": "El secreto de sus ojos",
+   "overview": "Un empleado judicial jubilado quiere escribir una novela sobre el caso que nunca pudo olvidar. Al revisar el pasado vuelve también a una historia de amor que dejó sin decir.",
+   "release_date": "2009-08-13",
+   "runtime": 129,
+   "genres": [
+    {
+     "id": 18,
+     "name": "Drama"
+    },
+    {
+     "id": 9648,
+     "name": "Misterio"
+    },
+    {
+     "id": 10749,
+     "name": "Romance"
+    }
+   ],
+   "genre_ids": [
+    18,
+    9648,
+    10749
+   ],
+   "poster_path": "assets/posters/secreto-ojos.svg",
+   "original_language": "es",
+   "production_countries": [
+    {
+     "iso_3166_1": "AR",
+     "name": "Argentina"
+    },
+    {
+     "iso_3166_1": "ES",
+     "name": "España"
+    }
+   ],
+   "credits": {
+    "cast": [
+     {
+      "name": "Ricardo Darín"
+     },
+     {
+      "name": "Soledad Villamil"
+     },
+     {
+      "name": "Pablo Rago"
+     },
+     {
+      "name": "Guillermo Francella"
+     }
+    ],
+    "crew": [
+     {
+      "job": "Director",
+      "name": "Juan José Campanella"
+     }
+    ]
+   },
+   "vote_average": 0,
+   "vote_count": 0,
+   "estado_cine": "cartelera"
+  },
+  {
+   "id": 265195,
+   "title": "Relatos salvajes",
+   "original_title": "Relatos salvajes",
+   "overview": "Seis historias independientes con algo en común: gente corriente que un día pierde el control. Una multa, una ruta, un casamiento; cualquier excusa alcanza para estallar.",
+   "release_date": "2014-08-21",
+   "runtime": 122,
+   "genres": [
+    {
+     "id": 35,
+     "name": "Comedia"
+    },
+    {
+     "id": 18,
+     "name": "Drama"
+    },
+    {
+     "id": 53,
+     "name": "Suspenso"
+    }
+   ],
+   "genre_ids": [
+    35,
+    18,
+    53
+   ],
+   "poster_path": "assets/posters/relatos-salvajes.svg",
+   "original_language": "es",
+   "production_countries": [
+    {
+     "iso_3166_1": "AR",
+     "name": "Argentina"
+    },
+    {
+     "iso_3166_1": "ES",
+     "name": "España"
+    }
+   ],
+   "credits": {
+    "cast": [
+     {
+      "name": "Ricardo Darín"
+     },
+     {
+      "name": "Oscar Martínez"
+     },
+     {
+      "name": "Leonardo Sbaraglia"
+     },
+     {
+      "name": "Érica Rivas"
+     },
+     {
+      "name": "Rita Cortese"
+     }
+    ],
+    "crew": [
+     {
+      "job": "Director",
+      "name": "Damián Szifron"
+     }
+    ]
+   },
+   "vote_average": 0,
+   "vote_count": 0,
+   "estado_cine": "cartelera"
+  },
+  {
+   "id": 13651,
+   "title": "Esperando la carroza",
+   "original_title": "Esperando la carroza",
+   "overview": "Mamá Cora desaparece y la familia, que hasta ayer discutía quién se tenía que hacer cargo de ella, se junta a velarla. El problema es que nadie se fijó bien si era ella.",
+   "release_date": "1985-05-06",
+   "runtime": 94,
+   "genres": [
+    {
+     "id": 35,
+     "name": "Comedia"
+    }
+   ],
+   "genre_ids": [
+    35
+   ],
+   "poster_path": "assets/posters/esperando-carroza.svg",
+   "original_language": "es",
+   "production_countries": [
+    {
+     "iso_3166_1": "AR",
+     "name": "Argentina"
+    }
+   ],
+   "credits": {
+    "cast": [
+     {
+      "name": "China Zorrilla"
+     },
+     {
+      "name": "Antonio Gasalla"
+     },
+     {
+      "name": "Luis Brandoni"
+     },
+     {
+      "name": "Betiana Blum"
+     }
+    ],
+    "crew": [
+     {
+      "job": "Director",
+      "name": "Alejandro Doria"
+     }
+    ]
+   },
+   "vote_average": 0,
+   "vote_count": 0,
+   "estado_cine": "ultimos"
+  },
+  {
+   "id": 19460,
+   "title": "El hijo de la novia",
+   "original_title": "El hijo de la novia",
+   "overview": "Rafael vive corriendo detrás de su restaurante y no llega a nada más. Un susto de salud y un pedido de su padre, casarse por iglesia con su mujer enferma, lo obligan a frenar.",
+   "release_date": "2001-08-16",
+   "runtime": 123,
+   "genres": [
+    {
+     "id": 35,
+     "name": "Comedia"
+    },
+    {
+     "id": 18,
+     "name": "Drama"
+    },
+    {
+     "id": 10749,
+     "name": "Romance"
+    }
+   ],
+   "genre_ids": [
+    35,
+    18,
+    10749
+   ],
+   "poster_path": "assets/posters/hijo-novia.svg",
+   "original_language": "es",
+   "production_countries": [
+    {
+     "iso_3166_1": "AR",
+     "name": "Argentina"
+    },
+    {
+     "iso_3166_1": "ES",
+     "name": "España"
+    }
+   ],
+   "credits": {
+    "cast": [
+     {
+      "name": "Ricardo Darín"
+     },
+     {
+      "name": "Héctor Alterio"
+     },
+     {
+      "name": "Norma Aleandro"
+     },
+     {
+      "name": "Natalia Verbeke"
+     },
+     {
+      "name": "Eduardo Blanco"
+     }
+    ],
+    "crew": [
+     {
+      "job": "Director",
+      "name": "Juan José Campanella"
+     }
+    ]
+   },
+   "vote_average": 0,
+   "vote_count": 0,
+   "estado_cine": "cartelera"
+  },
+  {
+   "id": 714888,
+   "title": "Argentina, 1985",
+   "original_title": "Argentina, 1985",
+   "overview": "Los fiscales Julio Strassera y Luis Moreno Ocampo arman, contra reloj y con un equipo muy joven, la acusación contra las juntas militares en el juicio que marcó la vuelta de la democracia.",
+   "release_date": "2022-09-29",
+   "runtime": 140,
+   "genres": [
+    {
+     "id": 18,
+     "name": "Drama"
+    },
+    {
+     "id": 36,
+     "name": "Historia"
+    }
+   ],
+   "genre_ids": [
+    18,
+    36
+   ],
+   "poster_path": "assets/posters/argentina-1985.svg",
+   "original_language": "es",
+   "production_countries": [
+    {
+     "iso_3166_1": "AR",
+     "name": "Argentina"
+    }
+   ],
+   "credits": {
+    "cast": [
+     {
+      "name": "Ricardo Darín"
+     },
+     {
+      "name": "Peter Lanzani"
+     },
+     {
+      "name": "Alejandra Flechner"
+     }
+    ],
+    "crew": [
+     {
+      "job": "Director",
+      "name": "Santiago Mitre"
+     }
+    ]
+   },
+   "vote_average": 0,
+   "vote_count": 0,
+   "estado_cine": "cartelera"
+  },
+  {
+   "id": 153158,
+   "title": "Metegol",
+   "original_title": "Metegol",
+   "overview": "Los jugadores de un metegol cobran vida para ayudar a Amadeo, un chico tímido que tiene que recuperar su pueblo en un partido contra el mejor futbolista del mundo.",
+   "release_date": "2013-07-18",
+   "runtime": 106,
+   "genres": [
+    {
+     "id": 16,
+     "name": "Animación"
+    },
+    {
+     "id": 10751,
+     "name": "Familia"
+    },
+    {
+     "id": 12,
+     "name": "Aventura"
+    }
+   ],
+   "genre_ids": [
+    16,
+    10751,
+    12
+   ],
+   "poster_path": "assets/posters/metegol.svg",
+   "original_language": "es",
+   "production_countries": [
+    {
+     "iso_3166_1": "AR",
+     "name": "Argentina"
+    },
+    {
+     "iso_3166_1": "ES",
+     "name": "España"
+    }
+   ],
+   "credits": {
+    "cast": [],
+    "crew": [
+     {
+      "job": "Director",
+      "name": "Juan José Campanella"
+     }
+    ]
+   },
+   "vote_average": 0,
+   "vote_count": 0,
+   "estado_cine": "cartelera"
+  },
+  {
+   "id": 76696,
+   "title": "Medianeras",
+   "original_title": "Medianeras",
+   "overview": "Martín y Mariana viven a metros de distancia, en edificios enfrentados del centro de Buenos Aires, y no se conocen. La ciudad que los junta es la misma que los separa.",
+   "release_date": "2011-10-06",
+   "runtime": 95,
+   "genres": [
+    {
+     "id": 35,
+     "name": "Comedia"
+    },
+    {
+     "id": 18,
+     "name": "Drama"
+    },
+    {
+     "id": 10749,
+     "name": "Romance"
+    }
+   ],
+   "genre_ids": [
+    35,
+    18,
+    10749
+   ],
+   "poster_path": "assets/posters/medianeras.svg",
+   "original_language": "es",
+   "production_countries": [
+    {
+     "iso_3166_1": "AR",
+     "name": "Argentina"
+    },
+    {
+     "iso_3166_1": "ES",
+     "name": "España"
+    },
+    {
+     "iso_3166_1": "DE",
+     "name": "Alemania"
+    }
+   ],
+   "credits": {
+    "cast": [
+     {
+      "name": "Javier Drolas"
+     },
+     {
+      "name": "Pilar López de Ayala"
+     },
+     {
+      "name": "Inés Efron"
+     },
+     {
+      "name": "Carla Peterson"
+     }
+    ],
+    "crew": [
+     {
+      "job": "Director",
+      "name": "Gustavo Taretto"
+     }
+    ]
+   },
+   "vote_average": 0,
+   "vote_count": 0,
+   "estado_cine": "cartelera"
+  },
+  {
+   "id": 408537,
+   "title": "El ciudadano ilustre",
+   "original_title": "El ciudadano ilustre",
+   "overview": "Un escritor argentino premiado con el Nobel vuelve después de cuarenta años al pueblo que inspiró todos sus libros. Lo reciben como a un héroe, hasta que empiezan a recordar lo que escribió.",
+   "release_date": "2016-09-08",
+   "runtime": 118,
+   "genres": [
+    {
+     "id": 35,
+     "name": "Comedia"
+    },
+    {
+     "id": 18,
+     "name": "Drama"
+    }
+   ],
+   "genre_ids": [
+    35,
+    18
+   ],
+   "poster_path": "assets/posters/ciudadano-ilustre.svg",
+   "original_language": "es",
+   "production_countries": [
+    {
+     "iso_3166_1": "AR",
+     "name": "Argentina"
+    },
+    {
+     "iso_3166_1": "ES",
+     "name": "España"
+    }
+   ],
+   "credits": {
+    "cast": [
+     {
+      "name": "Oscar Martínez"
+     },
+     {
+      "name": "Dady Brieva"
+     },
+     {
+      "name": "Andrea Frigerio"
+     },
+     {
+      "name": "Nora Navas"
+     }
+    ],
+    "crew": [
+     {
+      "job": "Director",
+      "name": "Gastón Duprat"
+     },
+     {
+      "job": "Director",
+      "name": "Mariano Cohn"
+     }
+    ]
+   },
+   "vote_average": 0,
+   "vote_count": 0,
+   "estado_cine": "cartelera"
+  },
+  {
+   "id": 744857,
+   "title": "Cuando acecha la maldad",
+   "original_title": "Cuando acecha la maldad",
+   "overview": "Dos hermanos descubren en un paraje rural a un hombre a punto de dar a luz un demonio. Intentan sacarlo de ahí y hacen justo lo que no había que hacer.",
+   "release_date": "2023-11-09",
+   "runtime": 99,
+   "genres": [
+    {
+     "id": 27,
+     "name": "Terror"
+    },
+    {
+     "id": 9648,
+     "name": "Misterio"
+    }
+   ],
+   "genre_ids": [
+    27,
+    9648
+   ],
+   "poster_path": "assets/posters/cuando-acecha.svg",
+   "original_language": "es",
+   "production_countries": [
+    {
+     "iso_3166_1": "AR",
+     "name": "Argentina"
+    }
+   ],
+   "credits": {
+    "cast": [
+     {
+      "name": "Ezequiel Rodríguez"
+     },
+     {
+      "name": "Demián Salomón"
+     },
+     {
+      "name": "Luis Ziembrowski"
+     }
+    ],
+    "crew": [
+     {
+      "job": "Director",
+      "name": "Demián Rugna"
+     }
+    ]
+   },
+   "vote_average": 0,
+   "vote_count": 0,
+   "estado_cine": "ultimos"
+  },
+  {
+   "id": 596054,
+   "title": "La odisea de los giles",
+   "original_title": "La odisea de los giles",
+   "overview": "Plena crisis de 2001. Los vecinos de un pueblo pierden los ahorros que habían juntado para una cooperativa y, cuando descubren quién se quedó con la plata, planean recuperarla.",
+   "release_date": "2019-08-15",
+   "runtime": 116,
+   "genres": [
+    {
+     "id": 35,
+     "name": "Comedia"
+    },
+    {
+     "id": 12,
+     "name": "Aventura"
+    },
+    {
+     "id": 80,
+     "name": "Crimen"
+    }
+   ],
+   "genre_ids": [
+    35,
+    12,
+    80
+   ],
+   "poster_path": "assets/posters/odisea-giles.svg",
+   "original_language": "es",
+   "production_countries": [
+    {
+     "iso_3166_1": "AR",
+     "name": "Argentina"
+    },
+    {
+     "iso_3166_1": "ES",
+     "name": "España"
+    }
+   ],
+   "credits": {
+    "cast": [
+     {
+      "name": "Ricardo Darín"
+     },
+     {
+      "name": "Luis Brandoni"
+     },
+     {
+      "name": "Chino Darín"
+     },
+     {
+      "name": "Verónica Llinás"
+     },
+     {
+      "name": "Rita Cortese"
+     }
+    ],
+    "crew": [
+     {
+      "job": "Director",
+      "name": "Sebastián Borensztein"
+     }
+    ]
+   },
+   "vote_average": 0,
+   "vote_count": 0,
+   "estado_cine": "cartelera"
+  },
+  {
+   "id": 39335,
+   "title": "Moebius",
+   "original_title": "Moebius",
+   "overview": "Un tren del subte de Buenos Aires desaparece con todos sus pasajeros. Un matemático sospecha que la red creció tanto que se volvió infinita y que el tren sigue ahí, en algún lado.",
+   "release_date": "1996-10-17",
+   "runtime": 90,
+   "genres": [
+    {
+     "id": 878,
+     "name": "Ciencia ficción"
+    },
+    {
+     "id": 9648,
+     "name": "Misterio"
+    }
+   ],
+   "genre_ids": [
+    878,
+    9648
+   ],
+   "poster_path": "assets/posters/moebius.svg",
+   "original_language": "es",
+   "production_countries": [
+    {
+     "iso_3166_1": "AR",
+     "name": "Argentina"
+    }
+   ],
+   "credits": {
+    "cast": [
+     {
+      "name": "Guillermo Angelelli"
+     },
+     {
+      "name": "Roberto Carnaghi"
+     },
+     {
+      "name": "Annabella Levy"
+     }
+    ],
+    "crew": [
+     {
+      "job": "Director",
+      "name": "Gustavo Mosquera"
+     }
+    ]
+   },
+   "vote_average": 0,
+   "vote_count": 0,
+   "estado_cine": "ultimos"
+  },
+  {
+   "id": 19,
+   "title": "Metrópolis",
+   "original_title": "Metropolis",
+   "overview": "En una ciudad del futuro, los obreros viven bajo tierra y los dueños en las torres. El hijo del amo baja y lo que ve lo cambia todo. La copia más completa apareció en Buenos Aires en 2008.",
+   "release_date": "1927-01-10",
+   "runtime": 153,
+   "genres": [
+    {
+     "id": 878,
+     "name": "Ciencia ficción"
+    },
+    {
+     "id": 18,
+     "name": "Drama"
+    }
+   ],
+   "genre_ids": [
+    878,
+    18
+   ],
+   "poster_path": "assets/posters/metropolis.svg",
+   "original_language": "de",
+   "production_countries": [
+    {
+     "iso_3166_1": "DE",
+     "name": "Alemania"
+    }
+   ],
+   "credits": {
+    "cast": [
+     {
+      "name": "Brigitte Helm"
+     },
+     {
+      "name": "Gustav Fröhlich"
+     },
+     {
+      "name": "Alfred Abel"
+     },
+     {
+      "name": "Rudolf Klein-Rogge"
+     }
+    ],
+    "crew": [
+     {
+      "job": "Director",
+      "name": "Fritz Lang"
+     }
+    ]
+   },
+   "vote_average": 0,
+   "vote_count": 0,
+   "estado_cine": "cartelera"
+  },
+  {
+   "id": 653,
+   "title": "Nosferatu",
+   "original_title": "Nosferatu, eine Symphonie des Grauens",
+   "overview": "Un empleado inmobiliario viaja a los Cárpatos para cerrar una venta con el extraño conde Orlok. Cuando el conde se muda a la ciudad, la peste llega con él.",
+   "release_date": "1922-03-04",
+   "runtime": 94,
+   "genres": [
+    {
+     "id": 27,
+     "name": "Terror"
+    },
+    {
+     "id": 14,
+     "name": "Fantasía"
+    }
+   ],
+   "genre_ids": [
+    27,
+    14
+   ],
+   "poster_path": "assets/posters/nosferatu.svg",
+   "original_language": "de",
+   "production_countries": [
+    {
+     "iso_3166_1": "DE",
+     "name": "Alemania"
+    }
+   ],
+   "credits": {
+    "cast": [
+     {
+      "name": "Max Schreck"
+     },
+     {
+      "name": "Gustav von Wangenheim"
+     },
+     {
+      "name": "Greta Schröder"
+     }
+    ],
+    "crew": [
+     {
+      "job": "Director",
+      "name": "F. W. Murnau"
+     }
+    ]
+   },
+   "vote_average": 0,
+   "vote_count": 0,
+   "estado_cine": "cartelera"
+  },
+  {
+   "id": 3082,
+   "title": "Tiempos modernos",
+   "original_title": "Modern Times",
+   "overview": "Un obrero enloquece apretando tuercas en una línea de montaje. Entre la cárcel, la calle y trabajos que no le duran, conoce a una chica con la que vale la pena volver a intentarlo.",
+   "release_date": "1936-02-05",
+   "runtime": 87,
+   "genres": [
+    {
+     "id": 35,
+     "name": "Comedia"
+    },
+    {
+     "id": 18,
+     "name": "Drama"
+    },
+    {
+     "id": 10749,
+     "name": "Romance"
+    }
+   ],
+   "genre_ids": [
+    35,
+    18,
+    10749
+   ],
+   "poster_path": "assets/posters/tiempos-modernos.svg",
+   "original_language": "en",
+   "production_countries": [
+    {
+     "iso_3166_1": "US",
+     "name": "Estados Unidos"
+    }
+   ],
+   "credits": {
+    "cast": [
+     {
+      "name": "Charles Chaplin"
+     },
+     {
+      "name": "Paulette Goddard"
+     }
+    ],
+    "crew": [
+     {
+      "job": "Director",
+      "name": "Charles Chaplin"
+     }
+    ]
+   },
+   "vote_average": 0,
+   "vote_count": 0,
+   "estado_cine": "proximamente"
+  },
+  {
+   "id": 129,
+   "title": "El viaje de Chihiro",
+   "original_title": "千と千尋の神隠し",
+   "overview": "Durante una mudanza, Chihiro y sus padres cruzan un túnel hacia un mundo de espíritus. Para salvarlos tiene que trabajar en una casa de baños y no olvidarse de su nombre.",
+   "release_date": "2001-07-20",
+   "runtime": 125,
+   "genres": [
+    {
+     "id": 16,
+     "name": "Animación"
+    },
+    {
+     "id": 10751,
+     "name": "Familia"
+    },
+    {
+     "id": 14,
+     "name": "Fantasía"
+    }
+   ],
+   "genre_ids": [
+    16,
+    10751,
+    14
+   ],
+   "poster_path": "assets/posters/viaje-chihiro.svg",
+   "original_language": "ja",
+   "production_countries": [
+    {
+     "iso_3166_1": "JP",
+     "name": "Japón"
+    }
+   ],
+   "credits": {
+    "cast": [
+     {
+      "name": "Rumi Hiiragi"
+     },
+     {
+      "name": "Miyu Irino"
+     }
+    ],
+    "crew": [
+     {
+      "job": "Director",
+      "name": "Hayao Miyazaki"
+     }
+    ]
+   },
+   "vote_average": 0,
+   "vote_count": 0,
+   "estado_cine": "proximamente"
+  }
+ ]
+}
