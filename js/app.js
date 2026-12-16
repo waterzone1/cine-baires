@@ -95,7 +95,7 @@ async function iniciar() {
     ctx.peliculas = await catalogo.listar();
     ctx.aviso = catalogo.aviso;
     document.getElementById('origen').textContent = catalogo.origen === 'tmdb'
-      ? 'Datos e imágenes de TMDB. Este producto usa la API de TMDB, pero no está avalado ni certificado por TMDB.'
+      ? 'Horarios de demostración. Datos e imágenes de TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB.'
       : 'Programación de demostración. Los afiches son ilustraciones hechas para esta app.';
     await mostrar({ primera: true });
   } catch {

@@ -14,8 +14,8 @@ Abre un servidor local y muestra la dirección para entrar desde esta computador
 
 ## Datos
 
-- Sin configurar nada usa `data/catalogo.json`, con 16 películas reales y afiches ilustrados para esta app.
-- Para usar TMDB: guardar la key en `tmdb-key.txt` y correr `npm run tmdb`. Si la API falla, la app vuelve sola al catálogo local.
+- Muestra los estrenos de Argentina según TMDB. Si la API falla, usa `data/catalogo.json`, con 16 películas reales y afiches ilustrados para esta app.
+- Para cambiar la key de TMDB: guardarla en `tmdb-key.txt` y correr `npm run tmdb`. Sin key, se usa siempre el catálogo local.
 - Favoritos, reseñas y reservas se guardan en el dispositivo (`localStorage`).
 
 ## Limitaciones conocidas
