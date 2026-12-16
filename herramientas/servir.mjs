@@ -26,7 +26,10 @@ createServer(async (pedido, respuesta) => {
   }
 }).listen(puerto, () => {
   console.log(`En esta computadora: http://localhost:${puerto}`);
-  for (const red of Object.values(networkInterfaces()).flat()) {
-    if (red.family === 'IPv4' && !red.internal) console.log(`Desde el celular o el iPad, en la misma wifi: http://${red.address}:${puerto}`);
+  console.log('Desde el celular o el iPad, usá la dirección de la red que compartan:');
+  for (const [nombre, direcciones] of Object.entries(networkInterfaces())) {
+    for (const red of direcciones) {
+      if (red.family === 'IPv4' && !red.internal) console.log(`  http://${red.address}:${puerto}  (${nombre})`);
+    }
   }
 });
