@@ -1,0 +1,12 @@
+{
+  "name": "cine-baires",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Cine Baires: cartelera, reseñas y reserva de butacas. Sitio estático, sin paso de build.",
+  "type": "module",
+  "scripts": {
+    "start": "node herramientas/servir.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "tmdb": "node herramientas/configurar-tmdb.mjs"
+  }
+}
