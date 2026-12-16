@@ -41,6 +41,11 @@ for (const [nombre, ancho, alto] of ANCHOS) {
     n += 1;
     const desborde = await p.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
     assert.ok(desborde <= 0, `${nombre}/${que}: se desborda ${desborde}px a lo ancho`);
+    // La página recorta lo que sobra, así que además se mira cada elemento. Los días se desplazan de costado a propósito.
+    const afuera = await p.evaluate(() => [...document.querySelectorAll('body *')]
+      .filter((e) => e.offsetParent && !e.closest('.dias, .solo-lector, svg') && e.getBoundingClientRect().width && e.getBoundingClientRect().right > window.innerWidth + 1)
+      .map((e) => e.className || e.tagName));
+    assert.deepEqual(afuera, [], `${nombre}/${que}: elementos fuera de la pantalla`);
     await p.waitForTimeout(350);
     if (carpeta) await p.screenshot({ path: join(carpeta, `${nombre}-${String(n).padStart(2, '0')}-${que}.png`) });
   };
@@ -73,9 +78,12 @@ for (const [nombre, ancho, alto] of ANCHOS) {
     await foto('filtros');
     await p.locator('.dialogo button[type=submit]').click();
     assert.equal(await p.textContent('[data-activos]'), '1');
+    const borde = await p.locator('[data-abrir-filtros]').evaluate((e) => e.getBoundingClientRect().right);
+    assert.ok(borde <= ancho - 12, `el botón Filtros se sale de la pantalla: ${borde}`);
   }
   assert.equal(await cuantas(), 2);
   if (nombre === 'mac') await foto('filtros');
+  else await foto('filtrada');
   if (nombre === 'mac') await p.click('.panel-filtros [data-limpiar]');
   else {
     await p.click('[data-abrir-filtros]');
