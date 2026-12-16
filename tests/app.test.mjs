@@ -137,6 +137,9 @@ test('reservas: bloquea butacas tomadas, respeta el máximo y libera al cancelar
 
 const listaTmdb = { results: [{ id: 7, title: 'Prueba', overview: 'x', release_date: '2026-12-10', genre_ids: [18], poster_path: '/a.jpg', vote_average: 7.46, vote_count: 10 }] };
 const tmdb = async (url) => {
+  // Detalle: es un reestreno, con fecha original vieja. El de la 8 falla a propósito.
+  if (/\/movie\/7\?/.test(url)) return { ok: true, json: async () => ({ ...listaTmdb.results[0], release_date: '1999-05-01', runtime: 120, production_countries: [{ iso_3166_1: 'US', name: 'United States of America' }], genres: [{ name: 'Drama' }], credits: { cast: [{ name: 'Ana Prueba' }], crew: [] } }) };
+  if (/\/movie\/8\?/.test(url)) return { ok: false, status: 500 };
   if (url.includes('/genre/')) return { ok: true, json: async () => ({ genres: [{ id: 18, name: 'Drama' }] }) };
   return { ok: true, json: async () => (url.includes('upcoming') ? { results: [{ id: 8, title: 'Futura', release_date: '2027-01-20', genre_ids: [] }] } : listaTmdb) };
 };
@@ -150,6 +153,11 @@ test('TMDB se convierte al mismo modelo que el catálogo local', async () => {
   assert.deepEqual(lista[0].generos, ['Drama']);
   assert.deepEqual(lista.map((p) => p.estado), ['cartelera', 'proximamente']);
   assert.equal(estadoSegunEstreno('2026-10-01', MANIANA), 'ultimos');
+  assert.equal(lista[0].duracion, 120);
+  assert.deepEqual(lista[0].paises, ['Estados Unidos']);
+  assert.deepEqual(lista[0].elenco, ['Ana Prueba'], 'se puede buscar por elenco');
+  assert.equal(lista[0].anio, '1999', 'el año es el de la película; el estado, el de la cartelera');
+  assert.equal(lista[1].titulo, 'Futura', 'si falla un detalle, la película igual aparece');
 });
 
 test('si TMDB falla se usa el catálogo local y se avisa', async () => {

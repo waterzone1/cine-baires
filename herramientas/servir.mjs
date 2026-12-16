@@ -17,7 +17,9 @@ createServer(async (pedido, respuesta) => {
     const ruta = decodeURIComponent(new URL(pedido.url, 'http://x').pathname);
     const archivo = normalize(join(raiz, ruta.endsWith('/') ? `${ruta}index.html` : ruta));
     if (!archivo.startsWith(raiz + sep) || archivo.slice(raiz.length).split(sep).some((p) => p.startsWith('.'))) throw new Error('fuera');
-    const datos = await readFile(archivo);
+    let datos = await readFile(archivo);
+    // Con SIN_TMDB=1 se prueba la app con su catálogo propio, aunque haya una clave cargada.
+    if (process.env.SIN_TMDB && archivo.endsWith(`js${sep}config.js`)) datos = "export const TMDB_KEY = '';";
     respuesta.writeHead(200, { 'Content-Type': tipos[extname(archivo)] || 'application/octet-stream', 'Cache-Control': 'no-cache' });
     respuesta.end(datos);
   } catch {

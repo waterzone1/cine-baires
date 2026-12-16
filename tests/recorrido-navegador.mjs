@@ -12,7 +12,7 @@ const playwright = requerir('playwright');
 const [motor = 'chromium', carpeta] = process.argv.slice(2);
 const PUERTO = motor === 'webkit' ? 8124 : 8123;
 const URL_APP = `http://localhost:${PUERTO}/`;
-const servidor = spawn(process.execPath, [fileURLToPath(new URL('../herramientas/servir.mjs', import.meta.url)), String(PUERTO)], { stdio: 'ignore' });
+const servidor = spawn(process.execPath, [fileURLToPath(new URL('../herramientas/servir.mjs', import.meta.url)), String(PUERTO)], { stdio: 'ignore', env: { ...process.env, SIN_TMDB: '1' } });
 process.on('exit', () => servidor.kill());
 await new Promise((r) => { setTimeout(r, 800); });
 
@@ -225,7 +225,7 @@ const simular = (p, falla) => Promise.all([
     let cuerpo = { results: Array.from({ length: 25 }, (_, i) => peli(i + 1, i % 2 ? '2026-10-01' : '2026-12-10')) };
     if (u.includes('/genre/')) cuerpo = { genres: [{ id: 18, name: 'Drama' }] };
     else if (u.includes('/upcoming')) cuerpo = { results: [peli(99, '2099-01-01')] };
-    else if (/\/movie\/\d+/.test(u)) cuerpo = { ...peli(1, '2026-12-10'), runtime: 100, genres: [{ name: 'Drama' }], reviews: { results: [{ author: 'Autor', content: '<b>Texto</b>', url: 'https://www.themoviedb.org/review/1' }] } };
+    else if (/\/movie\/\d+/.test(u)) cuerpo = { ...peli(Number(u.match(/\/movie\/(\d+)/)[1]), '2003-01-01'), runtime: 100, genres: [{ name: 'Drama' }], credits: { cast: [{ name: 'Actriz de prueba' }], crew: [] }, reviews: { results: [{ author: 'Autor', content: '<b>Texto</b>', url: 'https://www.themoviedb.org/review/1' }] } };
     return r.fulfill({ json: cuerpo, headers: { 'access-control-allow-origin': '*' } });
   }),
 ]);
@@ -238,6 +238,8 @@ const simular = (p, falla) => Promise.all([
   await p.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
   await p.waitForFunction(() => document.querySelectorAll('.tarjeta-enlace').length === 26);
   assert.match(await p.textContent('#origen'), /TMDB/);
+  await p.fill('#buscar', 'actriz de prueba');
+  assert.ok(await p.locator('.tarjeta-enlace').count() >= 20, 'busca por elenco también con TMDB');
   await p.click('a[href="#/pelicula/1"]');
   await p.waitForSelector('.detalle');
   assert.match(await p.textContent('.detalle'), /TMDB 7\.4\/10/);

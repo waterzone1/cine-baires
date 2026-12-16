@@ -191,6 +191,7 @@ legend { padding: 0; margin-bottom: 8px; font-weight: 600; }
 .estrellas .llena { color: var(--verde); }
 .estrellas .llena .icono { fill: currentColor; }
 .sinopsis { max-width: 65ch; margin-bottom: 16px; }
+.sinopsis + .boton { margin: 14px 0; }
 .ficha { display: grid; gap: 10px; margin-top: 4px; }
 .ficha dt { color: var(--suave); font-size: .875rem; }
 .deslizador {

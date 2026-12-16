@@ -22,7 +22,7 @@ export function aPelicula(dato, { imagenes = '', generos = [], hoy = new Date() 
     poster: dato.poster_path ? imagenes + dato.poster_path : '',
     direccion: equipo.filter((p) => p.job === 'Director').map((p) => p.name),
     elenco: elenco.slice(0, 5).map((p) => p.name),
-    paises: (dato.production_countries || []).map((p) => p.name),
+    paises: (dato.production_countries || []).map(nombrePais),
     puntajeTmdb: dato.vote_count ? Math.round(dato.vote_average * 10) / 10 : null,
     votosTmdb: dato.vote_count || 0,
     estado: dato.estado_cine || estadoSegunEstreno(dato.release_date, hoy),
@@ -33,6 +33,12 @@ export function aPelicula(dato, { imagenes = '', generos = [], hoy = new Date() 
       url: r.url,
     })),
   };
+}
+
+// TMDB da los países en inglés: con el código se obtiene el nombre en español.
+const PAISES = new Intl.DisplayNames(['es'], { type: 'region' });
+function nombrePais({ iso_3166_1: codigo, name }) {
+  try { return PAISES.of(codigo) || name; } catch { return name; }
 }
 
 // verde = en cartelera, rojo = últimos días, naranja = próximamente
